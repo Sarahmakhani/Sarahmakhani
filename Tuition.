@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sarah's Tuition - London</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2a7ae2;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        section {
+            margin-bottom: 25px;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 40px;
+        }
+        .contact-info {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sarah's Tuition</h1>
+        <p>Friendly tutoring in London for school students</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hi, I’m Sarah — a motivated 15-year-old tutor based in London. I enjoy helping students improve their confidence and grades with personalised lessons.</p>
+    </section>
+
+    <section>
+        <h2>Subjects I Tutor</h2>
+        <ul>
+            <li>Mathematics (up to GCSE level)</li>
+            <li>English Language and Literature</li>
+            <li>Science (Biology, Chemistry, Physics basics)</li>
+            <li>Homework support and revision help</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pricing & Availability</h2>
+        <p>One-on-one tuition: £12 per hour</p>
+        <p>Group sessions (2-3 students): £8 per person, per hour</p>
+        <p>Available evenings and weekends</p>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <p>If you're interested in booking a session or want to learn more, please get in touch!</p>
+        <p class="contact-info">Phone: 01234 567890</p>
+        <p>Based in London — happy to tutor online or in-person (following safety guidelines).</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Sarah's Tuition</p>
+    </footer>
+</body>
+</html>
